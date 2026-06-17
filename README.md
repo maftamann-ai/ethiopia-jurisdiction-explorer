@@ -97,9 +97,11 @@ src/
 
 ### Netlify
 1. Push to GitHub
-2. Connect repo in Netlify
+2. Connect repo in Netlify (build settings are in `netlify.toml`)
 3. Build command: `npm run build`
 4. Publish directory: `dist`
+
+Production uses `/api` as the API base URL (see `.env.production`). `netlify.toml` proxies `/api/*` to `https://api.onestop.et/api/v1/*` to avoid browser CORS issues on the deployed site.
 
 ## Submission Notes
 
